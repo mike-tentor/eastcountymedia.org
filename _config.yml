@@ -1,7 +1,7 @@
 title: East County Media
 description: Create and support independent, public interest news, emergency alerts, and events to inform inland San Diego County
 url: "https://mike-tentor.github.io"
-baseurl: "/ECM-DEV-site"
+baseurl: "/eastcountymedia.org"
 theme: jekyll-theme-cayman
 plugins:
   - jekyll-seo-tag
