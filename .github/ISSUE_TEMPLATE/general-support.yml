@@ -21,7 +21,7 @@ body:
     attributes:
       label: Related page or URL
       description: If this concerns a particular page, include its full URL.
-      placeholder: https://mike-tentor.github.io/ECM-DEV-site/
+      placeholder: https://mike-tentor.github.io/eastcountymedia.org/
   - type: textarea
     id: details
     attributes:

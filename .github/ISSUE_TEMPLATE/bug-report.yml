@@ -28,7 +28,7 @@ body:
     attributes:
       label: Page or URL
       description: Which page is affected? Please include the full URL if possible.
-      placeholder: https://mike-tentor.github.io/ECM-DEV-site/
+      placeholder: https://mike-tentor.github.io/eastcountymedia.org/
     validations:
       required: true
   - type: textarea

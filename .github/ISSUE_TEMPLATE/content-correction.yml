@@ -20,7 +20,7 @@ body:
     attributes:
       label: Page or URL
       description: Which page contains the item to correct?
-      placeholder: https://mike-tentor.github.io/ECM-DEV-site/
+      placeholder: https://mike-tentor.github.io/eastcountymedia.org/
     validations:
       required: true
   - type: textarea
